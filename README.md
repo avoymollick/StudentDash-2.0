@@ -31,3 +31,6 @@
 ## Admin Home Page
 <img src="Pics/Admin_Home.png">
 
+## My role
+
+I led the team and helped build StudentDash-2.0 at AIUB. See the [original team repository](https://github.com/AIUBCodeArchives/StudentDash-2.0) for the project history and contributor credits.
